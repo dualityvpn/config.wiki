@@ -20,7 +20,7 @@ an invented example, read when none is named (see [Catalogue](Catalogue)).
 | Numbers in one place | a string that quotes a config number holds a placeholder bound to the config path; the tests reject literal numbers |
 | Typed catalog | Python only: products, plans and the free plan's grant as typed objects with the lookups of a purchase ([Typed Catalog](Typed-Catalog)) |
 | Generators | iOS `.strings` and `DualityConfig.swift`, Flutter `.arb` and `product_config.dart`, Adapty exports ([Generators](Generators), [Paywalls](Paywalls)); a validator holds a catalogue and the strings to their rules ([Tests](Tests)) |
-| Build downloads | `fetch/fetch.sh`, the one script the backend, site, iOS and Flutter repositories copy to `scripts/fetch.sh` to put in place what their `downloads.lock` lists ([fetch.sh](Fetch-Script)) |
+| Build downloads | `fetch/fetch.sh`, the one script the backend, site, iOS and Flutter repositories copy to `deps/fetch.sh` to put in place what their `deps/downloads.lock` lists ([fetch.sh](Fetch-Script)) |
 
 ## Pages
 

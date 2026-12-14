@@ -5,7 +5,7 @@ CI (`.github/workflows/ci.yml`) runs these on every push and pull request, on Py
 with Node 20. Run them locally the same way:
 
 ```bash
-pip install -r requirements-dev.txt
+pip install --group dev
 python -m duality_config.tools.validate --all        # schemas, the rules, generator output parses
 python -m duality_config.tools.validate --all --catalog /path/to/catalog   # the same for another catalogue
 python -m pytest tests -q                              # on the example catalogue

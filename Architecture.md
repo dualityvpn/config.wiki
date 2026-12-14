@@ -21,14 +21,14 @@ duality_config/             the Python package:
   strings/                    typed views of the localisation documents
   rules/                      the rules a configuration must satisfy, one class each
   tools/                      validate, generate (generators/: one module per output), check_packages, dump_api
-index.mjs, index.d.ts       the npm package and its types
+js/index.mjs, js/index.d.ts       the npm package and its types
 tests/                      pytest suite
 ```
 
 Browse: [examples/minimal](https://github.com/dualityvpn/config/blob/main/examples/minimal) ·
 [localizations](https://github.com/dualityvpn/config/blob/main/localizations) · [schema](https://github.com/dualityvpn/config/blob/main/schema) ·
-[duality_config](https://github.com/dualityvpn/config/blob/main/duality_config) · [index.mjs](https://github.com/dualityvpn/config/blob/main/index.mjs) ·
-[index.d.ts](https://github.com/dualityvpn/config/blob/main/index.d.ts) · [tests](https://github.com/dualityvpn/config/blob/main/tests)
+[duality_config](https://github.com/dualityvpn/config/blob/main/duality_config) · [js/index.mjs](https://github.com/dualityvpn/config/blob/main/js/index.mjs) ·
+[js/index.d.ts](https://github.com/dualityvpn/config/blob/main/js/index.d.ts) · [tests](https://github.com/dualityvpn/config/blob/main/tests)
 
 - Consumers read values at runtime and never copy an id, a price or a number. The consumers are
   the [backend](https://github.com/dualityvpn/backend/wiki), the

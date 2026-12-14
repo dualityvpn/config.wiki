@@ -1,5 +1,5 @@
 The same accessors in the Python package `duality_config` and the npm package `duality-config`
-([index.mjs](https://github.com/dualityvpn/config/blob/main/index.mjs), [index.d.ts](https://github.com/dualityvpn/config/blob/main/index.d.ts)). Install them as on [Install](Install).
+([js/index.mjs](https://github.com/dualityvpn/config/blob/main/js/index.mjs), [js/index.d.ts](https://github.com/dualityvpn/config/blob/main/js/index.d.ts)). Install them as on [Install](Install).
 The values come from the catalogue in use ([Catalogue](Catalogue)) and from the strings in this
 repository ([One Dictionary](One-Dictionary)). Python also has the [Typed Catalog](Typed-Catalog).
 

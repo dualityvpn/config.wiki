@@ -1,5 +1,5 @@
 The published packages import the Python and Node standard libraries only. The tools below build
-and check the repository (`requirements-dev.txt`, `pyproject.toml`).
+and check the repository (`pyproject.toml`, its `dev` dependency group).
 
 | Component | What it does here | Upstream | Licence |
 |---|---|---|---|
